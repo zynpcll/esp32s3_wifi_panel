@@ -620,11 +620,11 @@ void renderGhost() {
 }
 
 void renderMatrix() {
-  static const char* HEX = "0123456789ABCDEF";
+  static const char* HEXDIGITS = "0123456789ABCDEF";
   String l0, l1;
   for (int i = 0; i < 16; ++i) {
-    l0 += HEX[random(16)];
-    l1 += HEX[random(16)];
+    l0 += HEXDIGITS[random(16)];
+    l1 += HEXDIGITS[random(16)];
   }
   lcdLine(0, l0);
   lcdLine(1, l1);
