@@ -260,7 +260,8 @@ static const char* AP_PASS = "panel12345";       // en az 8 karakter
 | Ekran | Ne yapar |
 |-------|----------|
 | **Aglari Tara** | 2.4 GHz tarama; sinyale göre güçlüden zayıfa sıralı liste |
-| **Kendi AP Modu** | Kendi ağını yayınlar + **Web Panel**: telefonda canlı tarama tablosu (http://192.168.4.1) |
+| **Kendi AP Modu** | | **Kendi AP Modu** | Kendi ağını yayınlar: **ESP32-S3-Panel**, şifre **panel12345** · Web Panel: http://192.168.4.1 |
+
 | **Sinyal Olcer** | `MY_SSID` ağına bağlanır, RSSI + 16 çubuklu seviye göstergesi (canlı) |
 | **Guvenlik Rapor** | 5 sayfalık denetim: açık/WEP, WPA2/WPA3, gizli ağ, varsayılan isim, ikiz SSID, en iyi kanal |
 | **Kanal Doktoru** | Kanal yükü analizi — hangi kanala geçmen gerektiğini söyler |
